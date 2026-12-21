@@ -1,16 +1,28 @@
 {
   "notes": [
-    "cafe-noetico",
-    "nota-con-alias",
-    "prueba-robots",
-    "ensayos/sobre-el-metodo",
-    "practicas/primera-practica"
+    "arcane",
+    "build-01",
+    "el-punto-medio-entre-afuera-y-adentro",
+    "empezar-demasiado-fuerte",
+    "fotoregistro-1",
+    "fotoregistro-2",
+    "la-importancia-del-silencio-por-la-manana",
+    "lo-que-siento-cuando-programo-es-una-sensacion-extrema",
+    "mantra-001---yo-soy-amet-alvirde",
+    "mi-relacion-con-la-meditacion",
+    "ojala-que-pase-lo-que-va-a-pasar",
+    "registro-fotografico",
+    "samsara,-musica-y-ser",
+    "samsara,-silencio-y-ser",
+    "si-tu-eres-como-yo",
+    "sobre-levantarse-organicamente-por-la-manana",
+    "tienes-que-creer-en-ti-mismo",
+    "un-patron-antiguo",
+    "ver-el-mundo-con-lentes-nuevos",
+    "yo-soy-amet-alvirde"
   ],
-  "folders": ["ensayos", "practicas", "tags"],
-  "tags": ["metodo"],
+  "folders": ["tags"],
+  "tags": [],
   "tagsPath": "tags",
-  "aliases": [
-    { "path": "nota-vieja", "target": "nota-con-alias" },
-    { "path": "old-note", "target": "nota-con-alias" }
-  ]
+  "aliases": []
 }
