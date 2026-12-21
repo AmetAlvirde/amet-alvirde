@@ -17,6 +17,13 @@ const {
   title = "Amet Alvirde",
   description = "Experiencia humana polímata viviendo un sistema de múltiples consciencias a través del ininterrumpido, inevitable e irreversible viaje hacia mi destino.",
 } = Astro.props;
+
+// The page's own production address, also on previews. The build renders
+// /writing as /writing/; the site's public form has no trailing slash.
+const pageUrl = new URL(
+  Astro.url.pathname.replace(/(.)\/$/, "$1"),
+  import.meta.env.SITE,
+).href;
 ---
 
 <html lang="es">
@@ -75,7 +82,7 @@ const {
 		</script>
 		<!-- Open Graph / Facebook -->
 		<meta property="og:type" content="website" />
-		<meta property="og:url" content="https://www.ametalvirde.com/" />
+		<meta property="og:url" content={pageUrl} />
 		<meta property="og:title" content={title} />
 		<meta property="og:description" content={description} />
 		<meta property="og:image" content="https://www.ametalvirde.com/monogram-dark-mode.svg" />
@@ -83,7 +90,7 @@ const {
 
 		<!-- Twitter -->
 		<meta property="twitter:card" content="summary_large_image" />
-		<meta property="twitter:url" content="https://www.ametalvirde.com/" />
+		<meta property="twitter:url" content={pageUrl} />
 		<meta property="twitter:title" content={title} />
 		<meta property="twitter:description" content={description} />
 		<meta property="twitter:image" content="https://www.ametalvirde.com/monogram-dark-mode.svg" />
@@ -119,7 +126,7 @@ const {
 		</style>
 
 		<!-- Canonical URL -->
-		<link rel="canonical" href="https://www.ametalvirde.com/" />
+		<link rel="canonical" href={pageUrl} />
 	</head>
 	<body class="min-h-[100dvh] flex flex-col items-center">
 		<div class="flex-1 flex flex-col w-full">
