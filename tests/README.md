@@ -58,8 +58,8 @@ Route-Surface Contract Tests
     - `tests/cta.spec.ts`
   - Current checks:
     - Cartouche variant markers are present and route-specific (`hero` on `/`, `section` on `/writing`).
-    - Writing-page CTA renders as a focusable `<span role="link" aria-disabled="true">` (`data-cta-as="span"`, `data-cta-state="disabled"`, no `href`, inline `PRONTO` badge) while the public map is offline. It is a span, not an `<a>` without `href`, so Lighthouse's crawlable-anchors audit passes.
-    - The enabled external-link path (`href`, `target="_blank"`, `rel="noopener noreferrer"`) and the other render paths are covered by the component render tests in `src/components/cta.test.ts` (`pnpm test:unit`).
+    - Writing-page CTA renders as an `<a>` to `/writing/noema/` (`data-cta-as="a"`, `data-cta-state="enabled"`, same tab, no `PRONTO` badge). The local preview does not serve noema, so the test checks the link and not its target.
+    - The disabled span, the enabled external link (`href`, `target="_blank"`, `rel="noopener noreferrer"`) and the other render paths are covered by the component render tests in `src/components/cta.test.ts` (`pnpm test:unit`).
 
 - **How we run it**
   - Included in the full Playwright suite:
